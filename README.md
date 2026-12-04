@@ -49,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/gautamgaurabh421-ux/LeetCode-Solution/tree/master/1491-average-salary-excluding-the-minimum-and-maximum-salary) |
 | [1512-number-of-good-pairs](https://github.com/gautamgaurabh421-ux/LeetCode-Solution/tree/master/1512-number-of-good-pairs) |
+| [2574-left-and-right-sum-differences](https://github.com/gautamgaurabh421-ux/LeetCode-Solution/tree/master/2574-left-and-right-sum-differences) |
 ## Counting
 |  |
 | ------- |
@@ -119,4 +120,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0509-fibonacci-number](https://github.com/gautamgaurabh421-ux/LeetCode-Solution/tree/master/0509-fibonacci-number) |
+## Prefix Sum
+|  |
+| ------- |
+| [2574-left-and-right-sum-differences](https://github.com/gautamgaurabh421-ux/LeetCode-Solution/tree/master/2574-left-and-right-sum-differences) |
 <!---LeetCode Topics End-->
